@@ -4,12 +4,14 @@ Agent skill that tests a website or web app before it is called final: real user
 
 Every check ends as PASS, FAIL, BLOCKED or N/A. A check that did not run is never reported as passed.
 
+<img src="docs/report.png" width="820" alt="Real report table from a run on a Flask site on 11 December 2026: status per area on the first run (eight FAIL, including one critical security failure) and after the same-day fixes (PASS for contracts, functional, runtime, responsive, accessibility, SEO and browsers, partial PASS for security)">
+
 ## Install
 
 Claude Code (user level):
 
 ```sh
-git clone <this repo> ~/universal-web-qa
+git clone https://github.com/evaspace/universal-web-qa ~/universal-web-qa
 ln -sfn ~/universal-web-qa/universal-web-qa ~/.claude/skills/universal-web-qa
 ```
 
