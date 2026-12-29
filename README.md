@@ -8,7 +8,13 @@ Every check ends as PASS, FAIL, BLOCKED or N/A. A check that did not run is neve
 
 ## Install
 
-Claude Code (user level):
+One command for Claude Code, Codex, Cursor, Gemini CLI and other agents. It needs Node, and asks which agents to set up:
+
+```sh
+npx skills add evaspace/universal-web-qa
+```
+
+By hand, for Claude Code (user level):
 
 ```sh
 git clone https://github.com/evaspace/universal-web-qa ~/universal-web-qa
